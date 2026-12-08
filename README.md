@@ -7,7 +7,6 @@
 </div>
 <br />
 <p align="center">
-  <a href="https://github.com/ionic-team/ionic-portals/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ionic-team/ionic-portals/ci.yml?branch=main&style=flat-square" /></a>
   <a href="https://www.npmjs.com/package/@ionic/portals"><img src="https://img.shields.io/npm/dw/@ionic/portals?style=flat-square" /></a>
   <a href="https://www.npmjs.com/package/@ionic/portals"><img src="https://img.shields.io/npm/l/@ionic/portals?style=flat-square" /></a>
 </p>
@@ -28,6 +27,16 @@ Ionic Portals is a supercharged native Web View component for iOS and Android th
 ## Getting Started
 
 See our docs to [get started with Portals](https://ionic.io/docs/portals/getting-started/guide).
+
+## Building the web plugin
+
+Use Node.js 22 and install from the checked-in lockfile, as CI does:
+
+```bash
+cd plugin
+npm ci
+npm run build
+```
 
 ## License
 
